@@ -1,22 +1,22 @@
 <div align="center">
 
-# 👋 Hey, I'm Ritwik Raj
+#  Hey, I'm Ritwik Raj
 
-### 💻 B.Tech CSE Student | Frontend Developer in the Making | AI Explorer
+###  B.Tech CSE Student | Frontend Developer in the Making | AI Explorer
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00FFB3&center=true&vCenter=true&width=700&lines=Building+Modern+Web+Experiences;Learning+React.js+and+Full+Stack+Development;Exploring+AI-Powered+Web+Applications;Turning+Ideas+Into+Projects" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00FFB3&center=true&vCenter=true&width=700&lines=Building+Modern+Web+Experiences;Learning+RAG+Pipelines+and+Full+Stack+Development;Exploring+AI,+LLMs,+Chatbots,+and+Agentic+AI;Turning+Ideas+Into+Projects" alt="Typing SVG" />
 
 </div>
 
-**Learning • Building • Improving • Repeating 🚀**
+**Learning • Building • Improving • Repeating **
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 Hi! I'm **Ritwik Raj**, a first-year Computer Science Engineering student
 at **Lovely Professional University**.
@@ -40,17 +40,17 @@ Development, Python, Git & GitHub**, while exploring the world of
 ---
 
 
-## 💼 Tech Stack
+##  Tech Stack
 
 <div align="center">
 
-### 💻 Currently Using
+###  Currently Using
 
 <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode" />
 
 <br><br>
 
-### 🚀 Currently Learning
+###  Currently Learning
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,java,c,kotlin,mysql,angular" />
 
@@ -59,7 +59,7 @@ Development, Python, Git & GitHub**, while exploring the world of
 
 </div>
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
@@ -80,13 +80,13 @@ Development, Python, Git & GitHub**, while exploring the world of
 <img src="https://komarev.com/ghpvc/?username=ritwikrajofficialll-stack&label=Profile%20Views&color=0e75b6&style=flat" />
 
 </p>
----
 
-## 🌐 Portfolio
+
+##  Portfolio Website
 
 <div align="center">
 
-### 🚀 Check out my personal website
+###  Check out my personal website
 
 <a href="YOUR_PORTFOLIO_LINK">
   <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white" />
@@ -94,13 +94,13 @@ Development, Python, Git & GitHub**, while exploring the world of
 
 <br><br>
 
-*My portfolio is currently under development 🚧*
+*My portfolio is currently under development *
 
 </div>
 
 ---
 
-## 📬 Let's Connect
+##  Let's Connect
 
 <div align="center">
 
@@ -130,7 +130,7 @@ Development, Python, Git & GitHub**, while exploring the world of
 
 <div align="center">
 
-### 💻 Keep Learning. Keep Building. Keep Growing. 🚀
+###  Keep Learning. Keep Building. Keep Growing. 🚀
 
 **Thanks for visiting my profile! 👋**
 
