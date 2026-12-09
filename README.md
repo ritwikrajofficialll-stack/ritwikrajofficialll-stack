@@ -94,7 +94,7 @@ Development, Python, Git & GitHub**, while exploring the world of
 
 <br><br>
 
-*My portfolio is currently under development *
+*My portfolio is currently under development but still you can view it *
 
 </div>
 
