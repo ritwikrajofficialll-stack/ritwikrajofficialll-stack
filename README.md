@@ -2,7 +2,7 @@
 
 #  Hey, I'm Ritwik Raj
 
-###  B.Tech CSE Student | Frontend Developer in the Making | AI Explorer
+###  B.Tech CSE Student @LPU'30 | Frontend Developer in the Making | AI Explorer
 
 <div align="center"> 
 
