@@ -4,7 +4,7 @@
 
 ###  B.Tech CSE Student | Frontend Developer in the Making | AI Explorer
 
-<div align="center">
+<div align="center"> 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00FFB3&center=true&vCenter=true&width=700&lines=Building+Modern+Web+Experiences;Learning+RAG+Pipelines+and+Full+Stack+Development;Exploring+AI,+LLMs,+Chatbots,+and+Agentic+AI;Turning+Ideas+Into+Projects" alt="Typing SVG" />
 
