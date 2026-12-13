@@ -18,7 +18,7 @@
 
 ##  About Me
 
-Hi! I'm **Ritwik Raj**, a first-year Computer Science Engineering student
+Hi! developers this is **Ritwik Raj**, a first-year Computer Science Engineering student
 at **Lovely Professional University**.
 
 I'm currently focused on building a strong foundation in **Frontend
