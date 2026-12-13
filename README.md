@@ -1,6 +1,6 @@
 <div align="center">
 
-#  Hey, I'm Ritwik Raj 
+#  Hey, I'm Ritwik Raj
 
 ###  B.Tech CSE Student @LPU'30 | Frontend Developer in the Making | AI Explorer
 
