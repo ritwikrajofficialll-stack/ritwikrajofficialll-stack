@@ -50,7 +50,7 @@ Development, Python, Git & GitHub**, while exploring the world of
 
 <br><br>
 
-###  Currently Learning
+###  Currently Exploring
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,java,c,kotlin,typescript,angular" />
 
